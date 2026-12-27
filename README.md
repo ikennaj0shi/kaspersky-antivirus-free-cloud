@@ -62,3 +62,4 @@ Turn on the weekly scheduled scan in the first session, and keep the quarantine 
 Kaspersky Antivirus Free Cloud is a product of Kaspersky Lab. Windows 10 and Windows 11 are trademarks of Microsoft Corporation. Behaviour and available settings may differ between releases and feature editions.
 
 <!-- m:31367efeb5 -->
+
